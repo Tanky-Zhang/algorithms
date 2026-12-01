@@ -16,7 +16,10 @@
 - [3. 无重复字符的最长子串](03-slidingwindow/0003-longest-substring-without-repeating-characters.md)（提示后完成）
 - [438. 找到字符串中所有字母异位词](03-slidingwindow/0438-find-all-anagrams-in-a-string.md)（教练纠正后完成）
 - [560. 和为 K 的子数组](04-substring/0560-subarray-sum-equals-k.md)（提示后完成）
+- [239. 滑动窗口最大值](04-substring/0239-sliding-window-maximum.md)（堆版通过，独立程度待确认）
+- [53. 最大子数组和](05-array/0053-maximum-subarray.md)（提示后完成）
+- [56. 合并区间](05-array/0056-merge-intervals.md)（提示后完成）
 
 复习日志：[reviews.md](reviews.md)；训练交接：[sessions.md](sessions.md)；月度安排：[../PLAN.md](../PLAN.md)。
 
-待继续：239. 滑动窗口最大值，尚未创建模板。11月27日先复习1、3、438、560。教练示范或纠正过的版本不代表独立掌握，复习时需要自行复现。
+待继续：189. 轮转数组，尚未创建模板。76仅模板，暂缓到困难题阶段；不计完成。下一次先核对到期及积压复习。最新交接见../HANDOFF.md。
