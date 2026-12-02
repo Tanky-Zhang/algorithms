@@ -19,7 +19,11 @@
 - [239. 滑动窗口最大值](04-substring/0239-sliding-window-maximum.md)（堆版通过，独立程度待确认）
 - [53. 最大子数组和](05-array/0053-maximum-subarray.md)（提示后完成）
 - [56. 合并区间](05-array/0056-merge-intervals.md)（提示后完成）
+- [189. 轮转数组](05-array/0189-rotate-array.md)（辅助数组及原地版均通过）
+- [238. 除了自身以外数组的乘积](05-array/0238-product-of-array-except-self.md)（前后缀数组版通过）
+- [73. 矩阵置零](06-matrix/0073-set-matrix-zeroes.md)（行列标记版通过）
+- [54. 螺旋矩阵](06-matrix/0054-spiral-matrix.md)（边界收缩版通过）
 
 复习日志：[reviews.md](reviews.md)；训练交接：[sessions.md](sessions.md)；月度安排：[../PLAN.md](../PLAN.md)。
 
-待继续：189. 轮转数组，尚未创建模板。76仅模板，暂缓到困难题阶段；不计完成。下一次先核对到期及积压复习。最新交接见../HANDOFF.md。
+待继续：48. 旋转图像，尚未创建模板。238的常量空间仅讨论、73常量空间未实现；76仅模板，困难阶段补练，不计完成。12月3日复习今日四题，并核对积压。最新交接见../HANDOFF.md。
