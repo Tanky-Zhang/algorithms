@@ -12,7 +12,7 @@ mvn test
 mvn -Dtest=TwoSumTest test
 ```
 
-已完成 TwoSum、GroupAnagrams、LongestConsecutive、MoveZeroes、ContainerWithMostWater、ThreeSum、TrappingRainWater 的首练与测试。接雨水另有教练提供的 trapTwoPointers 示范。后续新题仅在开始时创建模板，未实现模板应真实报告失败，不跳过或伪装通过。全量验证运行 `mvn test`。
+当前已覆盖21题，具体实现和独立程度见progress.md及HANDOFF.md。后续新题仅在开始时创建模板，未实现模板应真实报告失败，不跳过或伪装通过。
 
 ## 目录
 
@@ -31,6 +31,6 @@ Maven 仅使用标准目录 src/main/java 与 src/test/java。现有 src/com、l
 
 月度目标与每日新题见 [PLAN.md](PLAN.md)；每次结束时在 [notes/sessions.md](notes/sessions.md) 留下交接，下一次先读交接与到期复习。
 
-当前：2026-12-02训练结束，累计覆盖17/100；今日189、238、73、54通过，189含O(1)原地版。困难题未完成项暂缓，下一题48。完整交接以HANDOFF.md为准。
+当前：2026-12-11训练结束，累计覆盖21/100；今日48、240、160（含对齐版）、206通过。困难题未完成项暂缓，下一题234，尚未创建模板。完整交接以HANDOFF.md为准。
 
-全量mvn test包含76未实现模板，预计12项报错，不禁用测试。12月3日到期为189、238、73、54，先核对积压复习，再开始48，届时创建模板和测试。53、56今日仅口述，不增加编码次数；239今日D+1尚未完成。
+全量mvn test实际259项，247通过，76未实现模板12项报错，不禁用测试。12月12日到期为今日四题，旧积压保留；先核对复习，再开始234。160含本人授权的教练结构重构，不记为全程独立编码。

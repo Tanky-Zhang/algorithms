@@ -24,6 +24,11 @@
 - [73. 矩阵置零](06-matrix/0073-set-matrix-zeroes.md)（行列标记版通过）
 - [54. 螺旋矩阵](06-matrix/0054-spiral-matrix.md)（边界收缩版通过）
 
+- [48. 旋转图像](06-matrix/0048-rotate-image.md)（转置与逐行反转通过）
+- [240. 搜索二维矩阵II](06-matrix/0240-search-a-2d-matrix-ii.md)（右上角搜索通过）
+- [160. 相交链表](07-linkedlist/0160-intersection-of-two-linked-lists.md)（Set与对齐版通过，含授权结构重构）
+- [206. 反转链表](07-linkedlist/0206-reverse-linked-list.md)（迭代版通过）
+
 复习日志：[reviews.md](reviews.md)；训练交接：[sessions.md](sessions.md)；月度安排：[../PLAN.md](../PLAN.md)。
 
-待继续：48. 旋转图像，尚未创建模板。238的常量空间仅讨论、73常量空间未实现；76仅模板，困难阶段补练，不计完成。12月3日复习今日四题，并核对积压。最新交接见../HANDOFF.md。
+待继续：234. 回文链表，尚未创建模板。累计21/100，12月12、14、18、25日复习48、240、160、206，旧积压保留。238常量空间仅讨论，73常量空间未实现；76仅模板，困难阶段补练，不计完成。最新交接见[HANDOFF.md](../HANDOFF.md)。
