@@ -1,5 +1,15 @@
 # Hot 100 训练进度
 
+最新完成（2026-12-13 23:11）：2. 两数相加，经末尾进位提示后自行修正，9/9 通过。累计 26/100，下一题 19. 删除链表的倒数第 N 个结点。
+
+最新完成（2026-12-13 22:07）：21 合并两个有序链表，经虚拟头节点提示后自行实现，8/8 通过。累计覆盖 25/100，下一题 2. 两数相加。
+
+最新完成（2026-12-13 21:54）：142 环形链表 II，沿用 HashSet、口述入口理由后自行实现，9/9 通过。累计覆盖 24/100，下一题 21. 合并两个有序链表。
+
+最新完成（2026-12-13 18:44）：141 环形链表，学员自行提出并实现 HashSet 方案，经节点引用语义确认，8/8 通过。累计覆盖 23/100，下一题 142. 环形链表 II。
+
+最新完成（2026-12-13 18:32）：234 回文链表，学员提出列表加双指针，经 Java 细节提示后自行修正，9/9 通过。累计覆盖 22/100，下一题 141. 环形链表。
+
 收尾交接（2026-12-11）：今日48、240、160（Set与对齐版）、206通过，累计21/100，下一题234。160含本人明确授权的结构重构；四题复习安排12月12、14、18、25日。全量259项中247通过，76暂缓模板12项未实现异常；旧逾期复习保留，最新交接见HANDOFF.md。
 
 最新完成（2026-12-11 19:59）：206迭代版6项通过，累计覆盖21/100；提示后自行修正，下一题234. 回文链表。本人计划本题后收尾，旧逾期复习不自动结清。
@@ -98,11 +108,11 @@ L0：没有思路；L1：阅读题解后能够理解；L2：能够独立实现�
 | --- | --- | --- | --- | --- | --- | --- |
 | 160 | [相交链表](https://leetcode.cn/problems/intersection-of-two-linked-lists/) | 简单 | L0（含对齐版，待独立评估） | 1 | 2026-12-11 19:45 +08:00 | 2026-12-12 |
 | 206 | [反转链表](https://leetcode.cn/problems/reverse-linked-list/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-11 19:59 +08:00 | 2026-12-12 |
-| 234 | [回文链表](https://leetcode.cn/problems/palindrome-linked-list/) | 简单 | L0 | 0 | — | — |
-| 141 | [环形链表](https://leetcode.cn/problems/linked-list-cycle/) | 简单 | L0 | 0 | — | — |
-| 142 | [环形链表 II](https://leetcode.cn/problems/linked-list-cycle-ii/) | 中等 | L0 | 0 | — | — |
-| 21 | [合并两个有序链表](https://leetcode.cn/problems/merge-two-sorted-lists/) | 简单 | L0 | 0 | — | — |
-| 2 | [两数相加](https://leetcode.cn/problems/add-two-numbers/) | 中等 | L0 | 0 | — | — |
+| 234 | [回文链表](https://leetcode.cn/problems/palindrome-linked-list/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-13 18:32 +08:00 | 2026-12-14 |
+| 141 | [环形链表](https://leetcode.cn/problems/linked-list-cycle/) | 简单 | L0（自行实现 HashSet 版，待独立评估） | 1 | 2026-12-13 18:44 +08:00 | 2026-12-14 |
+| 142 | [环形链表 II](https://leetcode.cn/problems/linked-list-cycle-ii/) | 中等 | L0（自行实现 HashSet 版，待独立评估） | 1 | 2026-12-13 21:54 +08:00 | 2026-12-14 |
+| 21 | [合并两个有序链表](https://leetcode.cn/problems/merge-two-sorted-lists/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-13 22:07 +08:00 | 2026-12-14 |
+| 2 | [两数相加](https://leetcode.cn/problems/add-two-numbers/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-13 23:11 +08:00 | 2026-12-14 |
 | 19 | [删除链表的倒数第 N 个结点](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/) | 中等 | L0 | 0 | — | — |
 | 24 | [两两交换链表中的节点](https://leetcode.cn/problems/swap-nodes-in-pairs/) | 中等 | L0 | 0 | — | — |
 | 25 | [K 个一组翻转链表](https://leetcode.cn/problems/reverse-nodes-in-k-group/) | 困难 | L0 | 0 | — | — |
