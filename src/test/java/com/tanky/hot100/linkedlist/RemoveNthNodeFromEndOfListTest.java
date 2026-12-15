@@ -22,12 +22,25 @@ class RemoveNthNodeFromEndOfListTest {
     @ParameterizedTest
     @MethodSource("cases")
     void removesExactlyTheNthNodeFromEnd(int[] values, int n) {
+        assertRemoval(values, n, false);
+    }
+
+    @ParameterizedTest
+    @MethodSource("cases")
+    void onePassRemovesExactlyTheNthNodeFromEnd(int[] values, int n) {
+        assertRemoval(values, n, true);
+    }
+
+    private void assertRemoval(int[] values, int n, boolean onePass) {
         ListNode[] nodes = new ListNode[values.length];
         for (int i = 0; i < values.length; i++) {
             nodes[i] = new ListNode(values[i]);
             if (i > 0) nodes[i - 1].next = nodes[i];
         }
-        ListNode current = new RemoveNthNodeFromEndOfList().removeNthFromEnd(nodes[0], n);
+        RemoveNthNodeFromEndOfList solution = new RemoveNthNodeFromEndOfList();
+        ListNode current = onePass
+                ? solution.removeNthFromEndOnePass(nodes[0], n)
+                : solution.removeNthFromEnd(nodes[0], n);
         int removedIndex = values.length - n;
         for (int i = 0; i < values.length; i++) {
             if (i == removedIndex) continue;

@@ -1,5 +1,9 @@
 # Hot 100 训练进度
 
+2026-12-15开始138：24两两交换链表8/8通过，累计28/100，练习次数1，最近练习2026-12-15，下一复习2026-12-16。25困难题暂缓；138已创建模板与测试，尚未完成。
+
+2026-12-15开始24：19两次遍历与快慢指针版均通过，累计覆盖27/100；19练习次数1，最近练习2026-12-15，下一复习2026-12-16。24已创建模板与测试，尚未完成。
+
 2026-12-14收尾：累计仍26/100。19已开始，当前两遍法草稿未完成且编译失败，未计完成或增加次数；下次继续19。今日仅口述复习，结果与待巩固点见notes/reviews.md及HANDOFF.md。
 
 最新完成（2026-12-13 23:11）：2. 两数相加，经末尾进位提示后自行修正，9/9 通过。累计 26/100，下一题 19. 删除链表的倒数第 N 个结点。
@@ -115,8 +119,8 @@ L0：没有思路；L1：阅读题解后能够理解；L2：能够独立实现�
 | 142 | [环形链表 II](https://leetcode.cn/problems/linked-list-cycle-ii/) | 中等 | L0（自行实现 HashSet 版，待独立评估） | 1 | 2026-12-13 21:54 +08:00 | 2026-12-14 |
 | 21 | [合并两个有序链表](https://leetcode.cn/problems/merge-two-sorted-lists/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-13 22:07 +08:00 | 2026-12-14 |
 | 2 | [两数相加](https://leetcode.cn/problems/add-two-numbers/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-13 23:11 +08:00 | 2026-12-14 |
-| 19 | [删除链表的倒数第 N 个结点](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/) | 中等 | L0 | 0 | — | — |
-| 24 | [两两交换链表中的节点](https://leetcode.cn/problems/swap-nodes-in-pairs/) | 中等 | L0 | 0 | — | — |
+| 19 | [删除链表的倒数第 N 个结点](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/) | 中等 | L0（两次遍历与一次遍历均通过，待独立评估） | 1 | 2026-12-15 10:11 +08:00 | 2026-12-16 |
+| 24 | [两两交换链表中的节点](https://leetcode.cn/problems/swap-nodes-in-pairs/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-15 10:31 +08:00 | 2026-12-16 |
 | 25 | [K 个一组翻转链表](https://leetcode.cn/problems/reverse-nodes-in-k-group/) | 困难 | L0 | 0 | — | — |
 | 138 | [随机链表的复制](https://leetcode.cn/problems/copy-list-with-random-pointer/) | 中等 | L0 | 0 | — | — |
 | 148 | [排序链表](https://leetcode.cn/problems/sort-list/) | 中等 | L0 | 0 | — | — |
