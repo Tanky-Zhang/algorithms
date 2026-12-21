@@ -122,7 +122,7 @@ L0：没有思路；L1：阅读题解后能够理解；L2：能够独立实现�
 | 19 | [删除链表的倒数第 N 个结点](https://leetcode.cn/problems/remove-nth-node-from-end-of-list/) | 中等 | L0（两次遍历与一次遍历均通过，待独立评估） | 1 | 2026-12-15 10:11 +08:00 | 2026-12-16 |
 | 24 | [两两交换链表中的节点](https://leetcode.cn/problems/swap-nodes-in-pairs/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-15 10:31 +08:00 | 2026-12-16 |
 | 25 | [K 个一组翻转链表](https://leetcode.cn/problems/reverse-nodes-in-k-group/) | 困难 | L0 | 0 | — | — |
-| 138 | [随机链表的复制](https://leetcode.cn/problems/copy-list-with-random-pointer/) | 中等 | L0 | 0 | — | — |
+| 138 | [随机链表的复制](https://leetcode.cn/problems/copy-list-with-random-pointer/) | 中等 | L1（教练示范，待独立实现） | 0 | 2026-12-15（示范） | 2026-12-16 |
 | 148 | [排序链表](https://leetcode.cn/problems/sort-list/) | 中等 | L0 | 0 | — | — |
 | 23 | [合并 K 个升序链表](https://leetcode.cn/problems/merge-k-sorted-lists/) | 困难 | L0 | 0 | — | — |
 | 146 | [LRU 缓存](https://leetcode.cn/problems/lru-cache/) | 中等 | L0 | 0 | — | — |
