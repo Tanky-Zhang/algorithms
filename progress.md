@@ -137,10 +137,10 @@ L0：没有思路；L1：阅读题解后能够理解；L2：能够独立实现�
 | --- | --- | --- | --- | --- | --- | --- |
 | 94 | [二叉树的中序遍历](https://leetcode.cn/problems/binary-tree-inorder-traversal/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-23 00:33 +08:00 | 2026-12-24 |
 | 104 | [二叉树的最大深度](https://leetcode.cn/problems/maximum-depth-of-binary-tree/) | 简单 | L0（递归版自行实现，待复习评估） | 1 | 2026-12-23 00:37 +08:00 | 2026-12-24 |
-| 226 | [翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/) | 简单 | L0 | 0 | — | — |
-| 101 | [对称二叉树](https://leetcode.cn/problems/symmetric-tree/) | 简单 | L0 | 0 | — | — |
-| 543 | [二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 简单 | L0 | 0 | — | — |
-| 102 | [二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/) | 中等 | L0 | 0 | — | — |
+| 226 | [翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-23 10:40 +08:00 | 2026-12-24 |
+| 101 | [对称二叉树](https://leetcode.cn/problems/symmetric-tree/) | 简单 | L0（提示后完成，待独立评估） | 1 | 2026-12-23 10:56 +08:00 | 2026-12-24 |
+| 543 | [二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 简单 | L1（自行实现深度，直径由教练示范） | 1 | 2026-12-23 11:13 +08:00 | 2026-12-24 |
+| 102 | [二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-23 11:31 +08:00 | 2026-12-24 |
 | 108 | [将有序数组转换为二叉搜索树](https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/) | 简单 | L0 | 0 | — | — |
 | 98 | [验证二叉搜索树](https://leetcode.cn/problems/validate-binary-search-tree/) | 中等 | L0 | 0 | — | — |
 | 230 | [二叉搜索树中第 K 小的元素](https://leetcode.cn/problems/kth-smallest-element-in-a-bst/) | 中等 | L0 | 0 | — | — |
