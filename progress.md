@@ -1,5 +1,7 @@
 # Hot 100 训练进度
 
+2026-12-24 完成 98，提示后自行修正，7/7 通过。累计覆盖 39/100，下一题 230。
+
 最新完成（2026-12-23）：104 二叉树的最大深度，学员自行实现递归，6/6 通过，累计 33/100。下一题 226。
 
 最新完成（2026-12-23）：94 中序遍历经提示后自行修正，7/7 通过，累计 32/100。下一题 104。
@@ -142,7 +144,7 @@ L0：没有思路；L1：阅读题解后能够理解；L2：能够独立实现�
 | 543 | [二叉树的直径](https://leetcode.cn/problems/diameter-of-binary-tree/) | 简单 | L1（自行实现深度，直径由教练示范） | 1 | 2026-12-23 11:13 +08:00 | 2026-12-24 |
 | 102 | [二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-23 11:31 +08:00 | 2026-12-24 |
 | 108 | [将有序数组转换为二叉搜索树](https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/) | 简单 | L0（模板与提示后完成，待独立评估） | 1 | 2026-12-23 | 2026-12-24 |
-| 98 | [验证二叉搜索树](https://leetcode.cn/problems/validate-binary-search-tree/) | 中等 | L0 | 0 | — | — |
+| 98 | [验证二叉搜索树](https://leetcode.cn/problems/validate-binary-search-tree/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-24 23:23 +08:00 | 2026-12-25 |
 | 230 | [二叉搜索树中第 K 小的元素](https://leetcode.cn/problems/kth-smallest-element-in-a-bst/) | 中等 | L0 | 0 | — | — |
 | 199 | [二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view/) | 中等 | L0 | 0 | — | — |
 | 114 | [二叉树展开为链表](https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/) | 中等 | L0 | 0 | — | — |
