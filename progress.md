@@ -1,5 +1,9 @@
 # Hot 100 训练进度
 
+2026-12-25 完成 114，专项测试 3/3 通过，累计覆盖 42/100。下一题 105。
+
+2026-12-25 完成 199，提示后自行修正，3/3 通过，累计覆盖 41/100。下一题 114。
+
 2026-12-24 完成 230，中序遍历列表版 7/7 通过，累计覆盖 40/100，下一题 199。
 
 2026-12-24 完成 98，提示后自行修正，7/7 通过。累计覆盖 39/100，下一题 230。
@@ -148,8 +152,8 @@ L0：没有思路；L1：阅读题解后能够理解；L2：能够独立实现�
 | 108 | [将有序数组转换为二叉搜索树](https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/) | 简单 | L0（模板与提示后完成，待独立评估） | 1 | 2026-12-23 | 2026-12-24 |
 | 98 | [验证二叉搜索树](https://leetcode.cn/problems/validate-binary-search-tree/) | 中等 | L0（提示后完成，待独立评估） | 1 | 2026-12-24 23:23 +08:00 | 2026-12-25 |
 | 230 | [二叉搜索树中第 K 小的元素](https://leetcode.cn/problems/kth-smallest-element-in-a-bst/) | 中等 | L0（提示后自行实现，待独立评估） | 1 | 2026-12-24 23:31 +08:00 | 2026-12-25 |
-| 199 | [二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view/) | 中等 | L0 | 0 | — | — |
-| 114 | [二叉树展开为链表](https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/) | 中等 | L0 | 0 | — | — |
+| 199 | [二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view/) | 中等 | L0（提示后自行修正，待独立评估） | 1 | 2026-12-25 13:18 +08:00 | 2026-12-26 |
+| 114 | [二叉树展开为链表](https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/) | 中等 | L0（提示后自行修正，待独立评估） | 1 | 2026-12-25 13:39 +08:00 | 2026-12-26 |
 | 105 | [从前序与中序遍历序列构造二叉树](https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 中等 | L0 | 0 | — | — |
 | 437 | [路径总和 III](https://leetcode.cn/problems/path-sum-iii/) | 中等 | L0 | 0 | — | — |
 | 236 | [二叉树的最近公共祖先](https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/) | 中等 | L0 | 0 | — | — |
